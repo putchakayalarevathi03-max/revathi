@@ -1,5 +1,3 @@
-# Simple Calculator Program in Python
-
 num1 = float(input("Enter first number: "))
 operator = input("Enter operator (+, -, *, /): ")
 num2 = float(input("Enter second number: "))
@@ -20,4 +18,4 @@ elif operator == "/":
         print("Error: Division by zero!")
 
 else:
-    print("Invalid operator!") 
+    print("Invalid operator!")
